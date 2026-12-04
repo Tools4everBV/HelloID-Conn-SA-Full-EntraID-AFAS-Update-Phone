@@ -41,7 +41,7 @@ Ensure AFAS Profit is configured with:
   - ClientId
   - ClientSecret
 - Loaded AFAS GetConnector:
-  - Tools4ever - HelloID - T4E_HelloID_Users_v2.gcn
+  - Tools4ever - HelloID - T4E_HelloID_Target_Employees.gcn
   - https://github.com/Tools4everBV/HelloID-Conn-Prov-Target-AFAS-Profit-Employees
 - Built-in Profit update connector: KnEmployee
 
@@ -102,7 +102,7 @@ The following endpoints are used by the connector
 |---------------------------------------------------------|---------------------------------------------|
 | https://graph.microsoft.com/v1.0/users/{id}             | Update Entra ID user attributes             |
 | https://login.microsoftonline.com/{tenant}/oauth2/token | Obtain access token for Microsoft Graph API |
-| {AFASBaseUrl}/connectors/T4E_HelloID_Users_v2           | Retrieve AFAS employee information          |
+| {AFASBaseUrl}/connectors/T4E_HelloID_Target_Employees   | Retrieve AFAS employee information          |
 | {AFASBaseUrl}/connectors/KnEmployee                     | Update AFAS employee phone numbers          |
 
 ### API documentation
